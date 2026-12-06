@@ -1,7 +1,7 @@
 
 
 ## Contents
-- [Task 1: Activation funnel](#task-1-activation-funnel)
+- [Task 1: User Activatoin with multiple definitions accross departments](#task-1-user-activatoin-with-multiple-definitions-accross-departments)
   - [Situation](#situation)
   - [Problem](#problem)
   - [Impact](#impact)
@@ -9,7 +9,7 @@
   - [Required output](#required-output)
   - [Sample output](#sample-output)
   - [Edge cases handled](#edge-cases-handled)
-- [Task 2: Learn and Ask Wilzy](#task-2-learn-and-ask-wilzy)
+- [Task 2: Learn effect on user behaviour](#task-2-learn-effect-on-user-behaviour)
   - [Situation](#situation-1)
   - [Problem](#problem-1)
   - [Impact](#impact-1)
@@ -21,7 +21,7 @@
 # Schema:
 ![alt text](image.png)
 
-## Task 1: Activation funnel
+## Task 1: User Activatoin with multiple definitions accross departments
 
 ### Situation
 The Growth, Product and Finance BAs report the activation funnel from Gold tables that store events, not users. They need one user-level table to report from.
@@ -78,7 +78,7 @@ The BAs own the reports and the decisions. The table is their shared input. Once
 - A user who never reached a step stays in the table with NULL timestamps.
 
 ---
-## Task 2: Learn and Ask Wilzy
+## Task 2: Learn effect on user behaviour
 
 ### Situation
 Growth and Product need to know whether Learn and Ask Wilzy turn users into investors.
