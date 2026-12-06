@@ -1,6 +1,9 @@
 
 
 ## Contents
+- [Objective](#objective)
+- [About Wilzy](#about-wilzy)
+- [Schema](#schema)
 - [Task 1: User Activatoin with multiple definitions accross departments](#task-1-user-activatoin-with-multiple-definitions-accross-departments)
   - [Situation](#situation)
   - [Problem](#problem)
@@ -17,6 +20,18 @@
   - [Required output](#required-output-1)
   - [Sample output](#sample-output-1)
   - [Edge cases handled](#edge-cases-handled-1)
+
+# Objective
+
+• This repo mimics Wilzy's data model, its typical data errors and the use cases a data analyst is likely to be asked for.
+
+• That analyst sits between Data Engineering (the Gold layer) and the Business Analysts, turn raw facts and dimensions into tables the BAs can report from, and align definitions and edge cases with them.
+
+# About Wilzy
+
+• Egyptian, FRA-regulated wealthtech app for guided retail investing, launched in November 2026.
+• Three pillars: Learn (education and the Ask Wilzy assistant), Plan (goals and net worth) and Invest (EGX equities and funds).
+• Revenue: brokerage commissions on trades and management fees on funds.
 
 # Schema:
 ![alt text](image.png)
